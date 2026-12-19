@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>State of the Shelf — Support</title>
-  <meta name="description" content="Support for State of the Shelf, an iOS reference app exploring U.S. book bans and state-level legislation.">
+  <meta name="description" content="Support for State of the Shelf, a free, offline-first iOS reference app for U.S. public-school book bans and state laws. No ads, no accounts, and no tracking.">
   <style>
     :root { --navy:#162440; --ink:#1d2433; --muted:#5b6475; --bg:#f6f4ef; --card:#ffffff; --accent:#9a3b2e; --line:#e4e0d6; }
     @media (prefers-color-scheme: dark) { :root { --navy:#0f1a30; --ink:#e8e6e1; --muted:#a9afbc; --bg:#0c1220; --card:#151d30; --accent:#e08a78; --line:#26314a; } }
@@ -21,7 +21,10 @@
     h2 { margin-top:0; font-size:1.25rem; }
     h3 { margin-bottom:.25rem; font-size:1.05rem; }
     a { color: var(--accent); }
+    ul { margin:.5rem 0 0; padding-left:1.2rem; }
+    li { margin:.35rem 0; }
     .btn { display:inline-block; background:var(--navy); color:#fff; padding:.6rem 1.1rem; border-radius:8px; text-decoration:none; font-weight:600; }
+    .disclaimer { color:var(--muted); }
     footer { border-top:1px solid var(--line); padding:1.25rem; color:var(--muted); font-size:.9rem; text-align:center; }
     footer a { margin: 0 .5rem; }
   </style>
@@ -37,7 +40,21 @@
   <main>
     <section>
       <h2>About the app</h2>
-      <p><strong>State of the Shelf — U.S. Banned Books &amp; State Laws</strong> is an iOS reference app exploring book bans and state-level legislation across the United States. Browse national counts, individual book entries, and state laws and regulations, and open the verified reporting behind each entry.</p>
+      <p><strong>State of the Shelf — U.S. Banned Books &amp; State Laws</strong> is a <strong>Free</strong> iOS reference app for U.S. public-school book bans and state-level legislation. It is <strong>100% offline-first</strong>: the catalog is bundled with the app, with no ads, no accounts, and no tracking. Browse national counts, individual book entries, and state laws and regulations, and open the verified reporting behind each entry.</p>
+    </section>
+    <section>
+      <h2>Current catalog</h2>
+      <p>The bundled catalog includes:</p>
+      <ul>
+        <li><strong>8,115 catalog entries</strong> (8,005 distinct titled books plus 110 series-unspecified entries)</li>
+        <li><strong>22,841 ban records</strong> across <strong>44 states + Federal/DoDEA</strong></li>
+        <li><strong>177 Utah titles</strong>, including all <strong>45</strong> official USBE HB 29 statewide titles</li>
+        <li><strong>56 applicable school-library laws</strong> across all 50 states + D.C. + Federal/DoDEA</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Ban rationales</h2>
+      <p>Where a documented rationale is available, the app displays it. When a school district did not publish a passage-level rationale, the app states that explicitly.</p>
     </section>
     <section>
       <h2>Contact support</h2>
@@ -46,12 +63,20 @@
     </section>
     <section>
       <h2>Frequently asked questions</h2>
+      <h3>Is the app free?</h3>
+      <p>Yes. State of the Shelf is free to download and use. There are no ads, no accounts, and no tracking.</p>
+      <h3>Does the app work offline?</h3>
+      <p>Yes. State of the Shelf is 100% offline-first. The catalog is bundled with the app, so browsing books, bans, and laws does not require a network connection. Opening a cited source uses an in-app browser and does need a connection.</p>
       <h3>How is data sourced?</h3>
-      <p>Entries are compiled from publicly available, verified reporting and official sources, such as news coverage, library and education organizations, and state legislative records. The Sources section of the app links to the reporting behind the tracker, and the app works offline with its bundled dataset.</p>
+      <p>Entries are compiled from publicly available, verified reporting and official sources, such as news coverage, library and education organizations, and state legislative records. The Sources section of the app links to the reporting behind the tracker, and the app works offline with its bundled dataset. The app displays documented ban rationales where they are available, and it states when a school district did not publish a passage-level rationale.</p>
       <h3>Does the app require an account?</h3>
-      <p>No. State of the Shelf does not require an account or sign-in, and it does not collect personal information.</p>
+      <p>No. State of the Shelf does not require an account or sign-in, and it does not collect personal information. There are no ads and no tracking.</p>
       <h3>How do I report a data correction?</h3>
       <p>Email <a href="mailto:tonyromo4pres@gmail.com?subject=State%20of%20the%20Shelf%20data%20correction">tonyromo4pres@gmail.com</a> with the book, state, or law involved, a description of the correction, and a link to a source if possible. We'll review it and update the data as appropriate.</p>
+    </section>
+    <section>
+      <h2>Disclaimer</h2>
+      <p class="disclaimer">State of the Shelf is for informational purposes only and is not legal advice. The app is not affiliated with or endorsed by PEN America, the American Library Association, or any government agency.</p>
     </section>
     <section>
       <h2>Privacy</h2>
